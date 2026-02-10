@@ -8,6 +8,10 @@ echo -n "abc" | xxd -p
 # python - str to base64
 base64.b64encode('string'.encode()).decode()
 
+# python - str to hex
+# 313233
+"123".encode("utf-8").hex()
+
 # python - hex to str
 # input: 0x70696e67202d6e203230203132372e302e302e31
 # output: ping -n 20 127.0.0.1
