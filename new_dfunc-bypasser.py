@@ -247,7 +247,7 @@ def get_disabled_classes(data):
 
     value = extract_setting(
         data,
-        "disable_classes"
+        "disable_functions"
     )
 
 
