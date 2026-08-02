@@ -33,8 +33,6 @@ inp = []
 
 inp = phpinfo.split('disable_functions</td><td class="v">')[1].split("</")[0].replace('&nbsp;','').split(',')
 
-print(inp)
-
 dangerous_functions = [
     'pcntl_alarm', 'pcntl_fork', 'pcntl_waitpid', 'pcntl_wait', 'pcntl_wifexited',
     'pcntl_wifstopped', 'pcntl_wifsignaled', 'pcntl_wifcontinued', 'pcntl_wexitstatus',
@@ -70,7 +68,6 @@ exploitable_functions = []
 
 for i in dangerous_functions:
     if i not in inp:
-        print(i)
         exploitable_functions.append(i)
 
 if len(exploitable_functions) == 0:
